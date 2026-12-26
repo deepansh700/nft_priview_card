@@ -1,0 +1,95 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    min-height: 100vh;
+    background-color: hsl(217, 54%, 11%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Outfit', sans-serif;
+}
+.card {
+    width: 350px;
+    padding: 24px;
+    background-color: hsl(216, 50%, 16%);
+    border-radius: 15px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+.image-container {
+    position: relative;
+    width: 100%;
+    border-radius: 8px; 
+}
+.nft-image {
+    display: block;
+    width: 100%;
+    border-radius: 8px;
+}
+h1 {
+    font-size: 22px;
+    font-weight: 600;
+    margin-top: 24px;
+    margin-bottom: 16px;
+}
+h1 a {
+    color: white;
+    text-decoration: none;
+}
+.description {
+    color: hsl(215, 51%, 70%);
+    font-size: 18px;
+    font-weight: 300;
+    line-height: 1.6;
+}
+.details {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.price {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: hsl(178, 100%, 50%);
+    font-weight: 600;
+}
+.price img {
+    width: 11px;
+}
+.time {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: hsl(215, 51%, 70%);
+}
+.clock {
+    font-size: 20px;
+}
+hr {
+    height: 1px;
+    background-color: hsl(215, 32%, 27%);
+}
+.creator {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 16px;
+}
+.avatar {
+    width: 33px;
+    height: 33px;
+    border: 1px solid white;
+    border-radius: 50%;
+}
+.creator p {
+    color: hsl(215, 51%, 70%);
+    font-size: 16px;
+}
+.creator a {
+    color: white;
+}
